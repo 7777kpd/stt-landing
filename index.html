@@ -81,8 +81,14 @@ header .in{display:flex;justify-content:space-between;align-items:center;gap:12p
 .split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,96px);align-items:end}
 .split .lead{padding-bottom:6px}
 .rule{margin-top:clamp(36px,5vw,56px);background:var(--ink);color:var(--cream);border-radius:28px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:center}
-.rule b{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
-.rule span{color:#B9B2A3;font-size:16.5px;line-height:1.55}
+.rl b{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+.rule .rl{display:flex;flex-direction:column;gap:16px}.rl span{color:#B9B2A3;font-size:16.5px;line-height:1.55}
+.prob{background:var(--cream);color:var(--ink);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column}
+.ph{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-bottom:8px}
+.pr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.pr b{display:block;font-size:14.5px;letter-spacing:0;line-height:1.2}.pr span{display:block;font-size:13px;color:var(--muted);line-height:1.35}
+.pr i{font-style:normal;font-size:12.5px;font-weight:800;color:#A33A2E;background:#F6E1DC;border-radius:999px;padding:4px 10px;flex:none}
+.pf{font-size:11.5px;color:var(--muted);text-align:center;padding-top:8px;border-top:1px solid var(--line)}
 .hr{border:0;border-top:1px solid var(--line);margin:clamp(56px,7vw,96px) 0}
 /* flow */
 .flow-h{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(32px,4vw,48px)}
@@ -180,7 +186,8 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
   <div><p class="eyebrow">Что внедряем</p><h2>Технология системной <span>и&nbsp;прибыльной дистрибуции</span></h2></div>
   <p class="lead">Каждый агент во всех филиалах и командах работает по одному стандарту — а не по своему пониманию.</p>
  </div>
- <div class="rule"><b>Главное правило системы — отказаться от того, что не система.</b><span>Когда точка не берёт заказ, в 75% случаев причина одна: «Всё есть с прошлого раза, ещё не продали». И часто — второй визит подряд. Это не случайность, а цена загрузки под план: сегодняшний заказ отнят у завтрашнего.</span></div>
+ <div class="rule"><div class="rl"><b>Главное правило системы — отказаться от того, что не система.</b><span>Когда точка не берёт заказ, в 75% случаев причина одна: «Всё есть с прошлого раза, ещё не продали». И часто — второй визит подряд. Это не случайность, а цена загрузки под план: сегодняшний заказ отнят у завтрашнего.</span></div>
+ <div class="prob"><div class="ph">Повторяются · 2+ раза за месяц</div><div class="pr"><div><b>Точка 1</b><span>Агент А · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 2</b><span>Агент Б · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pr"><div><b>Точка 3</b><span>Агент В · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 4</b><span>Агент Г · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pf">По реальным данным STT&nbsp;Navigator · обезличено</div></div></div>
 </div></section>
 
 <!-- 3. КАК РАБОТАЕТ -->
