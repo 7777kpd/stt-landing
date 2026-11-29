@@ -109,6 +109,7 @@ header .in{display:flex;justify-content:space-between;align-items:center;gap:12p
 .lo{color:var(--red2)}.hi{color:#5FC07F}
 .pr0{font-size:15px;font-weight:700;color:var(--cream)}.hid{font-size:14px;color:#B9B2A3;line-height:1.5}
 @media(max-width:980px){.dg{grid-template-columns:1fr}.dg-r{position:static}}
+.white .cy{background:var(--cream)}
 /* split sections */
 .split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,96px);align-items:start}
 .split .lead{padding-top:34px}
@@ -210,25 +211,18 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
 </div></section>
 
 <!-- 2. ОТКУДА СТАНДАРТ + ТЕХНОЛОГИЯ -->
-<section class="band" style="padding-top:clamp(40px,5vw,72px);border-top:1px solid var(--line)"><div class="in">
+<section class="band white"><div class="in">
  <div class="split">
   <div><p class="eyebrow">Откуда стандарт</p><h2>Не изобретать, <span>а&nbsp;взять проверенное.</span></h2></div>
   <div class="rcol"><p class="lead">Агент приходит, строит свою систему — и уходит вместе с ней. Можно годами крутиться в этом круге. А можно взять технологии, которые десятилетиями развивали международные компании, — оцифрованные в STT Navigator.</p></div>
  </div>
-<div class="cyc"><div class="cy"><b><i>1</i>Агент уходит</b><span class="no">Опыт и «своя система» уходят с ним</span><span class="ys">Остаются стандарт и история каждой точки</span></div><div class="cy"><b><i>2</i>Новый адаптируется</b><span class="no">Месяцы поиска, как выполнить план</span><span class="ys">Готовый ориентир по каждой точке</span></div><div class="cy"><b><i>3</i>Новый начинает</b><span class="no">Ещё одна «своя система» — круг заново</span><span class="ys">С первого дня — в общем стандарте</span></div></div>
- <hr class="hr">
- <div class="split">
-  <div><p class="eyebrow">Что внедряем</p><h2>Технология системной <span>и&nbsp;прибыльной дистрибуции</span></h2></div>
-  <p class="lead">Каждый агент во всех филиалах и командах работает по одному стандарту — а не по своему пониманию.</p>
- </div>
- <div class="rule"><div class="rl"><b>Главное правило системы — отказаться от того, что не система.</b><span>Когда точка не берёт заказ, в 75% случаев причина одна: «Всё есть с прошлого раза, ещё не продали». И часто — второй визит подряд. Это не случайность, а цена загрузки под план: сегодняшний заказ отнят у завтрашнего.</span></div>
- <div class="prob"><div class="ph">Повторяются · 2+ раза за месяц</div><div class="pr"><div><b>Точка 1</b><span>Агент А · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 2</b><span>Агент Б · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pr"><div><b>Точка 3</b><span>Агент В · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 4</b><span>Агент Г · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pf">По реальным данным STT&nbsp;Navigator · обезличено</div></div></div>
+<div class="cyc"><div class="cy"><b><i>1</i>Агент уходит</b><span class="no">Опыт и «своя система» уходят с ним</span><span class="ys">Остаются стандарт и история каждой точки</span></div><div class="cy"><b><i>2</i>Новый агент адаптируется</b><span class="no">Месяцы поиска, как выполнить план</span><span class="ys">Готовый ориентир по каждой точке</span></div><div class="cy"><b><i>3</i>Новый агент начинает</b><span class="no">Ещё одна «своя система» — круг заново</span><span class="ys">С первого дня — в общем стандарте</span></div></div>
 </div></section>
 
 <!-- 3b. ДИАГНОСТИКА -->
 <section class="band" id="diag"><div class="in">
  <div class="dg-h"><p class="eyebrow">Диагностика за 1 минуту</p><h2>Единая система <span style="color:var(--red2)">или&nbsp;100?</span> Проверьте свою.</h2>
- <p class="lead" style="max-width:52ch">Семь вопросов о вашей команде — и вы увидите свои показатели рядом с нормативом системы.</p></div>
+ <p class="lead" style="max-width:52ch">Восемь вопросов о вашей команде — и вы увидите свои показатели рядом с нормативом системы.</p></div>
  <div class="dg">
   <form class="dg-q" onsubmit="return false">
    <div class="q"><label>1. Сколько агентов в компании?</label><div class="ch" data-k="ag"><button type="button" data-v="10">до 30</button><button type="button" data-v="100" class="on">30–150</button><button type="button" data-v="300">150–500</button><button type="button" data-v="1000">500+</button></div></div>
@@ -238,6 +232,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
    <div class="q"><label>5. Какая доля заказов — вне маршрута?</label><div class="ch" data-k="o"><button type="button" data-v="0">почти нет</button><button type="button" data-v="0.08" class="on">до 10%</button><button type="button" data-v="0.2">10–30%</button><button type="button" data-v="0.4">больше</button><button type="button" data-v="x">не знаю</button></div></div>
    <div class="q"><label>6. Точки без заказа 2 контакта подряд — сколько возвращаются к заказам?</label><div class="ch" data-k="r"><button type="button" data-v="most">80% и больше</button><button type="button" data-v="half" class="on">50–80%</button><button type="button" data-v="few">меньше 50%</button><button type="button" data-v="x">не знаю</button></div></div>
    <div class="q"><label>7. Если неделю не контролировать агентов — будут ли они работать по стандарту?</label><div class="ch" data-k="c"><button type="button" data-v="yes">да, большинство</button><button type="button" data-v="part" class="on">часть</button><button type="button" data-v="no">нет, всё держится на контроле</button></div></div>
+   <div class="q"><label>8. Когда уходит агент — что уходит вместе с ним?</label><div class="ch" data-k="m"><button type="button" data-v="cl">клиенты и связи</button><button type="button" data-v="dip" class="on">продажи проседают, пока новый агент осваивается</button><button type="button" data-v="no">почти ничего — новый агент сразу работает по стандарту</button></div></div>
   </form>
   <div class="dg-r dark" aria-live="polite">
    <p class="rk">Ваша система</p>
@@ -246,6 +241,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
    <div class="mt gap"><div><span>Лучший и средний агент</span><small>разрыв в результате</small></div><b id="r3">×1.5</b><em id="r3t">это и есть 100 подходов</em></div>
    <div class="mt"><div><span>Удержание базы</span><small>точки без заказа 2 контакта подряд, вернувшиеся к заказам</small></div><b id="r4" class="sm">50–80%</b><em id="r4t"></em></div>
    <div class="mt"><div><span>На чём держится система</span><small>без контроля руководителя</small></div><b id="r5" class="sm">?</b><em id="r5t"></em></div>
+   <div class="mt"><div><span>Устойчивость при смене агента</span><small>связь точек с компанией, а не с агентом</small></div><b id="r6" class="sm">?</b><em id="r6t"></em></div>
    <p class="pr0">Цель визита — заказ. Деньги и мерчандайзинг — условия для заказа.</p>
    <div class="hid"><p style="margin-bottom:6px">Только на ваших данных — каждый день:</p><ul style="margin:0;padding-left:18px"><li>норматив нагрузки контактов на каждый день</li><li>задачи по улучшению маршрута на сегодня</li><li>причины отказов и точки СТТ</li><li>категории и фокусные заказы</li><li>золотая матрица в каждом заказе</li><li>приоритеты на месяц</li></ul></div>
    <p class="rk" style="color:var(--cream);text-transform:none;letter-spacing:0;font-size:16px">Разобрать на ваших данных — ответы уже в сообщении:</p>
@@ -385,7 +381,7 @@ for(let i=0;i<10;i++)for(let j=0;j<10;j++){
  h.innerHTML=`<line x1="${bx}" y1="${by}" x2="${bx+8}" y2="${by}" stroke="#3FAE6A" stroke-width="1.6" stroke-linecap="round" opacity=".5"/><circle cx="${bx}" cy="${by}" r="4.2" fill="#3FAE6A"/>`;B.appendChild(h);}
 });})();
 </script><script>
-(function(){const st={ag:'100',o:'0.08',r:'half',c:'part',v:25,a:15,b:22};const $=id=>document.getElementById(id);
+(function(){const st={ag:'100',o:'0.08',r:'half',c:'part',m:'dip',v:25,a:15,b:22};const $=id=>document.getElementById(id);
 const lim={v:[5,60],a:[0,60],b:[0,80]};
 document.querySelectorAll('.dg .ch').forEach(g=>g.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===t));st[g.dataset.k]=t.dataset.v;up()}));
 document.querySelectorAll('.dg .nm button').forEach(bt=>bt.addEventListener('click',()=>{const n=bt.dataset.n;st[n]=Math.max(lim[n][0],Math.min(lim[n][1],st[n]+ +bt.dataset.d));$(n).textContent=st[n];up()}));
@@ -396,8 +392,9 @@ const g=st.a?st.b/st.a:0;$('r3').textContent=st.a?'×'+g.toFixed(1):'—';$('r3'
 const r=RT[st.r];$('r4').textContent=r[0];$('r4').className='sm '+r[2];$('r4t').textContent=r[1];
 if(st.o==='x')$('r2').nextElementSibling.textContent='вы этого не видите — система видит каждый день';else $('r2').nextElementSibling.textContent='норматив 75%+';
 const CT={yes:['команда','система работает — команда считает её своей','hi'],part:['контроль','система есть, но держится на руководителе: уходит контроль — уходит стандарт','lo'],no:['только вид','система только выглядит: отчёты есть, а команда работает по-своему','lo']}[st.c];$('r5').textContent=CT[0];$('r5').className='sm '+CT[2];$('r5t').textContent=CT[1];
+const MT={cl:['низкая','продажи держатся на людях: точки привязаны к агенту, а не к компании','lo'],dip:['средняя','каждая замена агента стоит месяцев адаптации','lo'],no:['высокая','точки связаны с компанией, а не с агентом: привычка заказывать остаётся, агент — представитель системы','hi']}[st.m];$('r6').textContent=MT[0];$('r6').className='sm '+MT[2];$('r6t').textContent=MT[1];
 const agl={'10':'до 30','100':'30–150','300':'150–500','1000':'500+'}[st.ag];const ol={'0':'почти нет','0.08':'до 10%','0.2':'10–30%','0.4':'больше 30%','x':'не знаю'}[st.o];
-const txt='Здравствуйте! Прошёл диагностику на сайте: агентов '+agl+', норма '+st.v+' контактов (визиты + звонки), средний '+st.a+' / лучший '+st.b+' заказов в день, вне маршрута — '+ol+', возврат точек — '+r[0]+', без контроля по стандарту — '+({yes:'большинство',part:'часть',no:'нет'}[st.c])+'. Системная дистрибуция '+$('r1').textContent+'. Хочу разобрать на наших данных.';
+const txt='Здравствуйте! Прошёл диагностику на сайте: агентов '+agl+', норма '+st.v+' контактов (визиты + звонки), средний '+st.a+' / лучший '+st.b+' заказов в день, вне маршрута — '+ol+', возврат точек — '+r[0]+', без контроля по стандарту — '+({yes:'большинство',part:'часть',no:'нет'}[st.c])+', с уходом агента уходит — '+({cl:'клиенты и связи',dip:'продажи на время адаптации',no:'почти ничего'}[st.m])+'. Системная дистрибуция '+$('r1').textContent+'. Хочу разобрать на наших данных.';
 const src=(typeof SRC!=='undefined'?SRC:'direct');const t=encodeURIComponent(txt+' (сайт · '+src+')');
 const W=(typeof WA_PHONE!=='undefined'?WA_PHONE:'4367762009510'),T=(typeof TG_USER!=='undefined'?TG_USER:'DoroshchukConsulting');
 const box=$('dgbtn');if(!box.firstChild){box.innerHTML='<a class="btn btn-wa" data-src="diag-wa" target="_blank" rel="noopener"><i class="ic" data-ic="wa"></i><span>WhatsApp</span></a><a class="btn btn-tg" data-src="diag-tg" target="_blank" rel="noopener"><i class="ic" data-ic="tg"></i><span>Telegram</span></a>';if(typeof IC!=='undefined')box.querySelectorAll('[data-ic]').forEach(i=>i.innerHTML=IC[i.dataset.ic])}
