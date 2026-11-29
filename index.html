@@ -84,6 +84,31 @@ header .in{display:flex;justify-content:space-between;align-items:center;gap:12p
 .cy .no{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(220,91,78,.55)}
 .cy .ys{color:var(--green);font-weight:700}
 @media(max-width:860px){.cyc{grid-template-columns:1fr;gap:10px}.cy{padding:18px}}
+
+/* diagnostics */
+.dlink{color:#7FC08F;font-weight:700;font-size:15.5px;text-decoration:none;border-bottom:1px solid rgba(127,192,143,.4);align-self:flex-start}.dlink:hover{color:#9FD8AE}
+#diag{scroll-margin-top:70px}
+.dg-h{margin-bottom:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:14px}
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start}
+.dg-q{background:var(--paper);border-radius:28px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:20px}
+.q label{display:block;font-weight:700;font-size:16px;margin-bottom:10px;line-height:1.35}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button,.nm button{font:600 15px Onest,system-ui,sans-serif;border:0;background:var(--cream);color:var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px}
+.ch button.on{background:var(--ink);color:var(--cream)}
+.nm{display:flex;align-items:center;gap:10px}.nm button{width:44px;padding:0;font-size:20px}
+.nm output{min-width:52px;text-align:center;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.dg-r{background:var(--ink);color:var(--cream);border-radius:28px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:16px;position:sticky;top:90px}
+.rk{font-size:12.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#7FC08F}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid #45413A}
+.mt span{display:block;font-weight:700;font-size:16px}.mt small{display:block;font-size:13px;color:#B9B2A3}
+.mt b{font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1;text-align:right}.mt b.sm{font-size:30px}
+.mt em{grid-column:1/-1;font-style:normal;font-size:13px;color:#B9B2A3}
+.bar{grid-column:1/-1;position:relative;height:8px;background:#45413A;border-radius:4px;margin-top:6px;display:block}
+.bar i{display:block;height:100%;border-radius:4px;background:var(--red2);transition:width .3s}.bar i.ok{background:var(--green2)}
+.bar u{position:absolute;left:75%;top:-4px;bottom:-4px;width:2px;background:var(--cream);opacity:.7}
+.lo{color:var(--red2)}.hi{color:#5FC07F}
+.pr0{font-size:15px;font-weight:700;color:var(--cream)}.hid{font-size:14px;color:#B9B2A3;line-height:1.5}
+@media(max-width:980px){.dg{grid-template-columns:1fr}.dg-r{position:static}}
 /* split sections */
 .split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,96px);align-items:start}
 .split .lead{padding-top:34px}
@@ -179,7 +204,8 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
    <p class="offer">Единый стандарт продаж для <em>10 · 100 · 1000</em> агентов.</p>
    <p class="offsub">STT Navigator — решение, которое приводит команду любого размера к единой системе продаж.</p></div>
   <div class="cw-r"><div class="msg" data-pair="hero"></div>
-   <p class="note">Напишите — покажем, как это будет работать в вашей компании.</p></div>
+   <p class="note">Напишите — покажем, как это будет работать в вашей компании.</p>
+   <a class="dlink" href="#diag" data-src="hero-diag">Или проверьте свою систему за 1 минуту →</a></div>
  </div>
 </div></section>
 
@@ -197,6 +223,33 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}footer .in{display:flex;
  </div>
  <div class="rule"><div class="rl"><b>Главное правило системы — отказаться от того, что не система.</b><span>Когда точка не берёт заказ, в 75% случаев причина одна: «Всё есть с прошлого раза, ещё не продали». И часто — второй визит подряд. Это не случайность, а цена загрузки под план: сегодняшний заказ отнят у завтрашнего.</span></div>
  <div class="prob"><div class="ph">Повторяются · 2+ раза за месяц</div><div class="pr"><div><b>Точка 1</b><span>Агент А · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 2</b><span>Агент Б · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pr"><div><b>Точка 3</b><span>Агент В · Большой остаток товара (проверил лично)</span></div><i>2×</i></div><div class="pr"><div><b>Точка 4</b><span>Агент Г · Нам ничего не надо · Большой остаток товара</span></div><i>2×</i></div><div class="pf">По реальным данным STT&nbsp;Navigator · обезличено</div></div></div>
+</div></section>
+
+<!-- 3b. ДИАГНОСТИКА -->
+<section class="band" id="diag"><div class="in">
+ <div class="dg-h"><p class="eyebrow">Диагностика за 1 минуту</p><h2>Единая система <span style="color:var(--red2)">или&nbsp;100?</span> Проверьте свою.</h2>
+ <p class="lead" style="max-width:52ch">Шесть вопросов о вашей команде — и вы увидите свои показатели рядом с нормативом системы.</p></div>
+ <div class="dg">
+  <form class="dg-q" onsubmit="return false">
+   <div class="q"><label>1. Сколько агентов в компании?</label><div class="ch" data-k="ag"><button type="button" data-v="10">до 30</button><button type="button" data-v="100" class="on">30–150</button><button type="button" data-v="300">150–500</button><button type="button" data-v="1000">500+</button></div></div>
+   <div class="q"><label>2. Норма визитов в день у агента</label><div class="nm"><button type="button" data-d="-1" data-n="v">−</button><output id="v">25</output><button type="button" data-d="1" data-n="v">+</button></div></div>
+   <div class="q"><label>3. Заказов в день у <b>среднего</b> агента</label><div class="nm"><button type="button" data-d="-1" data-n="a">−</button><output id="a">15</output><button type="button" data-d="1" data-n="a">+</button></div></div>
+   <div class="q"><label>4. Заказов в день у <b>лучшего</b> агента</label><div class="nm"><button type="button" data-d="-1" data-n="b">−</button><output id="b">22</output><button type="button" data-d="1" data-n="b">+</button></div></div>
+   <div class="q"><label>5. Какая доля заказов — вне маршрута?</label><div class="ch" data-k="o"><button type="button" data-v="0">почти нет</button><button type="button" data-v="0.08" class="on">до 10%</button><button type="button" data-v="0.2">10–30%</button><button type="button" data-v="0.4">больше</button><button type="button" data-v="x">не знаю</button></div></div>
+   <div class="q"><label>6. Точки без заказа 2 визита подряд — сколько возвращаются к заказам?</label><div class="ch" data-k="r"><button type="button" data-v="most">80% и больше</button><button type="button" data-v="half" class="on">50–80%</button><button type="button" data-v="few">меньше 50%</button><button type="button" data-v="x">не знаю</button></div></div>
+  </form>
+  <div class="dg-r dark" aria-live="polite">
+   <p class="rk">Ваша система</p>
+   <div class="mt"><div><span>Системная дистрибуция</span><small>заказы ÷ визиты</small></div><b id="r1">60%</b><em>норматив 75%+</em><i class="bar"><i id="b1"></i><u></u></i></div>
+   <div class="mt"><div><span>Чистая дистрибуция</span><small>без заказов вне маршрута</small></div><b id="r2">55%</b><em>норматив 75%+</em><i class="bar"><i id="b2"></i><u></u></i></div>
+   <div class="mt gap"><div><span>Лучший и средний агент</span><small>разрыв в результате</small></div><b id="r3">×1.5</b><em id="r3t">это и есть 100 подходов</em></div>
+   <div class="mt"><div><span>Удержание базы</span><small>точки без заказа 2 визита подряд, вернувшиеся к заказам</small></div><b id="r4" class="sm">50–80%</b><em id="r4t"></em></div>
+   <p class="pr0">Цель визита — заказ. Деньги и мерчандайзинг — условия для заказа.</p>
+   <div class="hid"><p style="margin-bottom:6px">Только на ваших данных — каждый день:</p><ul style="margin:0;padding-left:18px"><li>норматив нагрузки визитов на каждый день</li><li>задачи по улучшению маршрута на сегодня</li><li>причины отказов и точки СТТ</li><li>категории и фокусные заказы</li></ul></div>
+   <p class="rk" style="color:var(--cream);text-transform:none;letter-spacing:0;font-size:16px">Разобрать на ваших данных — ответы уже в сообщении:</p>
+   <div class="msg" id="dgbtn"></div>
+  </div>
+ </div>
 </div></section>
 
 <!-- 3. КАК РАБОТАЕТ -->
@@ -329,5 +382,24 @@ for(let i=0;i<10;i++)for(let j=0;j<10;j++){
  const h=document.createElementNS(NS,'g');const bx=20+j*20,by=20+i*20;
  h.innerHTML=`<line x1="${bx}" y1="${by}" x2="${bx+8}" y2="${by}" stroke="#3FAE6A" stroke-width="1.6" stroke-linecap="round" opacity=".5"/><circle cx="${bx}" cy="${by}" r="4.2" fill="#3FAE6A"/>`;B.appendChild(h);}
 });})();
-</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "82b7819239cc4ce8b13aeffe89c755a4"}'></script><!-- End Cloudflare Web Analytics -->
+</script><script>
+(function(){const st={ag:'100',o:'0.08',r:'half',v:25,a:15,b:22};const $=id=>document.getElementById(id);
+const lim={v:[5,60],a:[0,60],b:[0,80]};
+document.querySelectorAll('.dg .ch').forEach(g=>g.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===t));st[g.dataset.k]=t.dataset.v;up()}));
+document.querySelectorAll('.dg .nm button').forEach(bt=>bt.addEventListener('click',()=>{const n=bt.dataset.n;st[n]=Math.max(lim[n][0],Math.min(lim[n][1],st[n]+ +bt.dataset.d));$(n).textContent=st[n];up()}));
+function setM(id,bid,val){const el=$(id),bar=$(bid);if(val==null){el.textContent='?';el.className='lo';bar.style.width='0';return}const p=Math.round(val*100);el.textContent=p+'%';el.className=p>=75?'hi':'lo';bar.style.width=Math.min(100,p)+'%';bar.className=p>=75?'ok':''}
+const RT={most:['80%+','норматив 80%+ · база держится','hi'],half:['50–80%','норматив 80%+ · часть базы уходит из системы','lo'],few:['<50%','норматив 80%+ · база тает с каждым месяцем','lo'],x:['?','вы этого не видите — система видит каждый день','lo']};
+function up(){const sys=st.v?st.a/st.v:0;setM('r1','b1',sys);setM('r2','b2',st.o==='x'?null:sys*(1-(+st.o)));
+const g=st.a?st.b/st.a:0;$('r3').textContent=st.a?'×'+g.toFixed(1):'—';$('r3').className=g>=1.3?'lo':'hi';$('r3t').textContent=g>=1.3?'это и есть 100 подходов: у каждого свой способ':'команда работает ровно';
+const r=RT[st.r];$('r4').textContent=r[0];$('r4').className='sm '+r[2];$('r4t').textContent=r[1];
+if(st.o==='x')$('r2').nextElementSibling.textContent='вы этого не видите — система видит каждый день';else $('r2').nextElementSibling.textContent='норматив 75%+';
+const agl={'10':'до 30','100':'30–150','300':'150–500','1000':'500+'}[st.ag];const ol={'0':'почти нет','0.08':'до 10%','0.2':'10–30%','0.4':'больше 30%','x':'не знаю'}[st.o];
+const txt='Здравствуйте! Прошёл диагностику на сайте: агентов '+agl+', норма '+st.v+' визитов, средний '+st.a+' / лучший '+st.b+' заказов в день, вне маршрута — '+ol+', возврат точек — '+r[0]+'. Системная дистрибуция '+$('r1').textContent+'. Хочу разобрать на наших данных.';
+const src=(typeof SRC!=='undefined'?SRC:'direct');const t=encodeURIComponent(txt+' (сайт · '+src+')');
+const W=(typeof WA_PHONE!=='undefined'?WA_PHONE:'4367762009510'),T=(typeof TG_USER!=='undefined'?TG_USER:'DoroshchukConsulting');
+const box=$('dgbtn');if(!box.firstChild){box.innerHTML='<a class="btn btn-wa" data-src="diag-wa" target="_blank" rel="noopener"><i class="ic" data-ic="wa"></i><span>WhatsApp</span></a><a class="btn btn-tg" data-src="diag-tg" target="_blank" rel="noopener"><i class="ic" data-ic="tg"></i><span>Telegram</span></a>';if(typeof IC!=='undefined')box.querySelectorAll('[data-ic]').forEach(i=>i.innerHTML=IC[i.dataset.ic])}
+box.children[0].href='https://wa.me/'+W+'?text='+t;box.children[1].href='https://t.me/'+T+'?text='+t}
+up()})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "82b7819239cc4ce8b13aeffe89c755a4"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
